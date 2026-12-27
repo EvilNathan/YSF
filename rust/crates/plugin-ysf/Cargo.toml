@@ -1,0 +1,11 @@
+[package]
+name = "plugin-ysf"
+version = "2.2.1"
+edition = "2021"
+description = "YSF (kurta999/IllidanS4) subset ditulis ulang Rust clean-room di ABI plugin Fase 8"
+license = "MPL-1.1"
+[lib]
+name = "plugin_ysf"
+crate-type = ["cdylib", "rlib"]
+[dependencies]
+samp-plugin-sdk = { path = "../samp-plugin-sdk" }
